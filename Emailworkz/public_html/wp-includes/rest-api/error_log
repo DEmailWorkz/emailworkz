@@ -1,0 +1,1 @@
+[25-Jun-2021 14:40:31 UTC] PHP Fatal error:  Class 'WP_HTTP_Response' not found in /home/emailworkz/public_html/wp-includes/rest-api/class-wp-rest-response.php on line 17

@@ -1,0 +1,20 @@
+[25-Jun-2021 13:15:31 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/emailworkz/public_html/wp-includes/block-supports/align.php:63
+Stack trace:
+#0 {main}
+  thrown in /home/emailworkz/public_html/wp-includes/block-supports/align.php on line 63
+[25-Jun-2021 13:16:13 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/emailworkz/public_html/wp-includes/block-supports/colors.php:155
+Stack trace:
+#0 {main}
+  thrown in /home/emailworkz/public_html/wp-includes/block-supports/colors.php on line 155
+[25-Jun-2021 13:19:01 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/emailworkz/public_html/wp-includes/block-supports/custom-classname.php:61
+Stack trace:
+#0 {main}
+  thrown in /home/emailworkz/public_html/wp-includes/block-supports/custom-classname.php on line 61
+[25-Jun-2021 13:20:27 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/emailworkz/public_html/wp-includes/block-supports/generated-classname.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/emailworkz/public_html/wp-includes/block-supports/generated-classname.php on line 64
+[25-Jun-2021 13:21:18 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Block_Supports' not found in /home/emailworkz/public_html/wp-includes/block-supports/typography.php:100
+Stack trace:
+#0 {main}
+  thrown in /home/emailworkz/public_html/wp-includes/block-supports/typography.php on line 100

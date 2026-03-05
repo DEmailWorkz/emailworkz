@@ -1,0 +1,4 @@
+[06-Feb-2020 10:57:25 UTC] PHP Fatal error:  Class 'getid3_handler' not found in /home/emailworkz/public_html/wp-includes/ID3/module.audio.ac3.php on line 18
+[25-Feb-2020 01:46:04 UTC] PHP Fatal error:  Class 'getid3_handler' not found in /home/emailworkz/public_html/wp-includes/ID3/module.audio.ac3.php on line 18
+[14-Jun-2020 09:02:07 UTC] PHP Fatal error:  Class 'getid3_handler' not found in /home/emailworkz/public_html/wp-includes/ID3/module.audio.ac3.php on line 18
+[10-Dec-2020 04:17:56 UTC] PHP Fatal error:  Class 'getid3_handler' not found in /home/emailworkz/public_html/wp-includes/ID3/module.audio.ac3.php on line 18

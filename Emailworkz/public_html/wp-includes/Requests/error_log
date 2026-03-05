@@ -1,0 +1,1 @@
+[25-Jun-2021 14:22:26 UTC] PHP Fatal error:  Interface 'Requests_Hooker' not found in /home/emailworkz/public_html/wp-includes/Requests/Hooks.php on line 15

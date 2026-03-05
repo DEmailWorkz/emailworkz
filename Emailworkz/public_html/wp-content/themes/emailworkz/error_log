@@ -1,0 +1,8 @@
+[18-Oct-2020 23:26:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/emailworkz/public_html/wp-content/themes/emailworkz/index.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/emailworkz/public_html/wp-content/themes/emailworkz/index.php on line 18
+[12-Feb-2021 22:55:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/emailworkz/public_html/wp-content/themes/emailworkz/index.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/emailworkz/public_html/wp-content/themes/emailworkz/index.php on line 18
