@@ -1,0 +1,9 @@
+.git
+.gitignore
+.well-known
+node_modules/
+wp-content/uploads/
+wp-content/cache/
+wp-content/backup-*
+.env
+.env.local

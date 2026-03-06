@@ -1,0 +1,41 @@
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: emailworkz_mysql
+    environment:
+      MYSQL_DATABASE: emailwor_emailworkznew
+      MYSQL_USER: emailwor_emusern
+      MYSQL_PASSWORD: OgSG[)Za9J1~
+      MYSQL_ROOT_PASSWORD: root_password_change_me
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    networks:
+      - emailworkz_network
+
+  wordpress:
+    build: .
+    container_name: emailworkz_wp
+    depends_on:
+      - mysql
+    environment:
+      DB_HOST: mysql
+      DB_NAME: emailwor_emailworkznew
+      DB_USER: emailwor_emusern
+      DB_PASSWORD: OgSG[)Za9J1~
+    ports:
+      - "80:80"
+    volumes:
+      - ./public_html:/var/www/html/public_html
+    networks:
+      - emailworkz_network
+
+volumes:
+  mysql_data:
+
+networks:
+  emailworkz_network:
+    driver: bridge

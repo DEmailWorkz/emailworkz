@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: emailworkz
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: DB_HOST
+        value: render-mysql-emailworkz
+      - key: DB_NAME
+        value: emailwor_emailworkznew
+      - key: DB_USER
+        value: emailwor_emusern
+      - key: DB_PASSWORD
+        fromSecret: DB_PASSWORD
+    connectService:
+      name: emailworkz-mysql
