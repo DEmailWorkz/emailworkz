@@ -1,0 +1,175 @@
+🚨 GIT NOT IN PATH - MANUAL SOLUTION
+════════════════════════════════════════════════════════════════════════════
+
+ERROR: 'git' is not recognized
+
+REASON: Git is installed but not in your system PATH
+
+SOLUTION: Use Git Bash directly (comes with Git)
+
+
+METHOD 1: OPEN GIT BASH (EASIEST)
+══════════════════════════════════════════════════════════════════════════
+
+Step 1: Right-click on Desktop
+Step 2: Look for "Git Bash Here"
+Step 3: Click it
+
+If you don't see it:
+  - Right-click on folder: D:\GEmailWorkz\Emailworkz
+  - Look for "Git Bash Here"
+  - Click it
+
+
+Step 4: A terminal window opens
+Step 5: Copy-paste these commands (one at a time, press Enter after each):
+
+git add public_html/index.html
+
+git commit -m "Add GitHub Pages homepage"
+
+git push --force-with-lease origin main
+
+
+WHAT YOU'LL SEE:
+═══════════════════════════════════════════════════════════════════════════
+
+After "git add...":
+  (no output = good)
+
+After "git commit...":
+  [main xxxxx] Add GitHub Pages homepage
+   1 file changed, 1 insertion(+)
+
+After "git push...":
+  Enumerating objects...
+  Writing objects...
+  ...
+  To github.com:DEmailWorkz/emailworkz.git
+   + xxxxx...xxxxx main (forced update)
+
+
+THEN:
+════════════════════════════════════════════════════════════════════════════
+
+Wait 2-3 minutes
+
+Visit: https://emailworkz.co
+
+You should see your beautiful homepage!
+
+
+METHOD 2: INSTALL GIT PROPERLY
+═════════════════════════════════════════════════════════════════════════════
+
+1. Download: https://git-scm.com/download/win
+2. Run installer
+3. During installation, check: "Add Git to PATH"
+4. Complete installation
+5. Restart computer
+6. Then use commands above
+
+
+METHOD 3: USE GITHUB DESKTOP
+═════════════════════════════════════════════════════════════════════════════
+
+Download: https://desktop.github.com
+
+1. Install and open GitHub Desktop
+2. Clone your repository
+3. In GitHub Desktop:
+   - Look for Changes tab
+   - See public_html/index.html
+   - Write commit message
+   - Click "Commit to main"
+   - Click "Push origin"
+4. Done!
+
+
+🎯 RECOMMENDED: METHOD 1 (Git Bash)
+═════════════════════════════════════════════════════════════════════════════
+
+It's the fastest!
+
+Steps:
+  1. Find folder: D:\GEmailWorkz\Emailworkz
+  2. Right-click → "Git Bash Here"
+  3. Paste 3 commands
+  4. Done!
+
+Time: 5 minutes
+
+
+EXACT COMMANDS TO PASTE IN GIT BASH:
+═════════════════════════════════════════════════════════════════════════════
+
+(Copy one, paste in Git Bash, press Enter, repeat)
+
+git add public_html/index.html
+
+git commit -m "Add GitHub Pages homepage"
+
+git push --force-with-lease origin main
+
+
+After third command completes:
+  ✓ Push successful
+  ✓ Your site is deploying
+  ✓ Wait 2-3 minutes
+  ✓ Visit https://emailworkz.co
+  ✓ Homepage live!
+
+
+IF GIT BASH NOT FOUND:
+═════════════════════════════════════════════════════════════════════════════
+
+Your Git might not be installed properly.
+
+Reinstall Git:
+  1. Go to: https://git-scm.com/download/win
+  2. Download latest version
+  3. Run installer
+  4. Important: Check "Add Git to PATH"
+  5. Complete installation
+  6. Restart computer
+  7. Then try again
+
+
+VERIFY GIT IS INSTALLED:
+═════════════════════════════════════════════════════════════════════════════
+
+Open Command Prompt:
+  Windows Key + R
+  Type: cmd
+  Press Enter
+
+Type: git --version
+
+If you see version number:
+  ✓ Git is installed
+  
+If you get "not recognized":
+  ✗ Reinstall Git with "Add to PATH" checked
+
+
+AFTER YOU PUSH:
+═════════════════════════════════════════════════════════════════════════════
+
+1. Close Git Bash
+2. Wait 2-3 minutes (GitHub deploys)
+3. Visit: https://emailworkz.co
+4. See your homepage! 🎉
+
+
+YOUR NEXT STEPS
+═════════════════════════════════════════════════════════════════════════════
+
+1. Find: D:\GEmailWorkz\Emailworkz
+2. Right-click → "Git Bash Here"
+3. Paste 3 commands above
+4. Press Enter after each
+5. Wait 2-3 minutes
+6. Visit emailworkz.co
+7. Done!
+
+That's all! Your site will be live!
