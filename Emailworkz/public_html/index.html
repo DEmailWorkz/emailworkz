@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmailWorkz - Email Marketing Platform</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        nav {
+            background-color: #f8f9fa;
+            padding: 1rem;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        nav a {
+            margin: 0 1rem;
+            text-decoration: none;
+            color: #667eea;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #764ba2;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 3rem 0;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+            border-radius: 10px;
+            margin-bottom: 3rem;
+        }
+        
+        .hero h2 {
+            font-size: 2em;
+            margin-bottom: 1rem;
+            color: #667eea;
+        }
+        
+        .hero p {
+            font-size: 1.1em;
+            color: #666;
+            margin-bottom: 2rem;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        .feature {
+            padding: 2rem;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .feature:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .feature h3 {
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-buttons {
+            text-align: center;
+            margin: 3rem 0;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            margin: 0 10px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: all 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+        
+        .btn-secondary {
+            background-color: #f8f9fa;
+            color: #667eea;
+            border: 2px solid #667eea;
+        }
+        
+        .btn-secondary:hover {
+            background-color: #667eea;
+            color: white;
+        }
+        
+        .info-section {
+            background-color: #f8f9fa;
+            padding: 3rem;
+            border-radius: 10px;
+            margin: 3rem 0;
+        }
+        
+        .info-section h2 {
+            color: #667eea;
+            margin-bottom: 1.5rem;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+        
+        footer p {
+            margin: 0.5rem 0;
+        }
+        
+        footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+        
+        .code-block {
+            background-color: #272822;
+            color: #f8f8f2;
+            padding: 1rem;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 1rem 0;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>📧 EmailWorkz</h1>
+        <p>Professional Email Marketing Platform</p>
+    </header>
+    
+    <nav>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/DEmailWorkz/emailworkz" target="_blank">GitHub Repository</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    
+    <div class="container">
+        <div class="hero">
+            <h2>Welcome to EmailWorkz</h2>
+            <p>Manage your email campaigns efficiently with our advanced tools and features.</p>
+            <div class="cta-buttons">
+                <a href="https://github.com/DEmailWorkz/emailworkz" class="btn btn-primary">View on GitHub</a>
+                <a href="#features" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+        
+        <section id="features">
+            <h2 style="text-align: center; color: #667eea; margin-bottom: 2rem;">Key Features</h2>
+            <div class="features">
+                <div class="feature">
+                    <h3>📊 Analytics</h3>
+                    <p>Track campaign performance with detailed analytics and insights.</p>
+                </div>
+                <div class="feature">
+                    <h3>🎯 Targeting</h3>
+                    <p>Advanced segmentation and targeting options for your audience.</p>
+                </div>
+                <div class="feature">
+                    <h3>⚙️ Automation</h3>
+                    <p>Automate your email workflows and save time.</p>
+                </div>
+                <div class="feature">
+                    <h3>🔒 Security</h3>
+                    <p>Enterprise-grade security to protect your data.</p>
+                </div>
+                <div class="feature">
+                    <h3>📱 Responsive</h3>
+                    <p>Mobile-friendly templates for all devices.</p>
+                </div>
+                <div class="feature">
+                    <h3>🚀 API</h3>
+                    <p>Powerful API for custom integrations.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="about" class="info-section">
+            <h2>About EmailWorkz</h2>
+            <p>EmailWorkz is a comprehensive email marketing platform designed for businesses of all sizes. Whether you're a startup or an enterprise, our tools help you create, send, and track email campaigns that drive results.</p>
+            <p style="margin-top: 1rem;">Built with modern web technologies and designed with user experience in mind, EmailWorkz provides everything you need to succeed in email marketing.</p>
+        </section>
+        
+        <section class="info-section">
+            <h2>Getting Started</h2>
+            <p>To get started with EmailWorkz, clone the repository and follow the setup instructions:</p>
+            <div class="code-block">
+git clone https://github.com/DEmailWorkz/emailworkz.git<br>
+cd emailworkz<br>
+# Follow the README.md for setup instructions
+            </div>
+        </section>
+        
+        <section class="info-section">
+            <h2>Repository Information</h2>
+            <ul style="margin-left: 2rem; margin-top: 1rem;">
+                <li><strong>Repository:</strong> <a href="https://github.com/DEmailWorkz/emailworkz" target="_blank">github.com/DEmailWorkz/emailworkz</a></li>
+                <li><strong>Owner:</strong> DEmailWorkz</li>
+                <li><strong>Status:</strong> Active Development</li>
+                <li><strong>License:</strong> MIT</li>
+            </ul>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2024 EmailWorkz. All rights reserved.</p>
+        <p><a href="https://github.com/DEmailWorkz/emailworkz">View on GitHub</a> | <a href="https://emailworkz.co">Visit Website</a></p>
+        <p style="margin-top: 1.5rem; opacity: 0.8;">Powered by GitHub Pages</p>
+    </footer>
+</body>
+</html>
