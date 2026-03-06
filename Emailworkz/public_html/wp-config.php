@@ -91,8 +91,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 	define( 'ABSPATH', dirname( __FILE__ ) . '/' );
 }
 
-define( 'WP_HOME', 'http://localhost' );
-define( 'WP_SITEURL', 'http://localhost' );
+// Dynamically set WP_HOME and WP_SITEURL
+if ( ! defined( 'WP_HOME' ) ) {
+    define( 'WP_HOME', 'http://' . $_SERVER['HTTP_HOST'] );
+}
+if ( ! defined( 'WP_SITEURL' ) ) {
+    define( 'WP_SITEURL', 'http://' . $_SERVER['HTTP_HOST'] );
+}
 
 /** Sets up WordPress vars and included files. */
 require_once( ABSPATH . 'wp-settings.php' );
