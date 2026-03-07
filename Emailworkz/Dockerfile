@@ -11,19 +11,21 @@ RUN docker-php-ext-install -j$(nproc) \
     opcache
 
 # Set Apache document root
-ENV APACHE_DOCUMENT_ROOT=/var/www/html/public_html
-RUN sed -ri -e 's!/var/www/html!${APACHE_DOCUMENT_ROOT}!g' /etc/apache2/sites-available/*.conf
+RUN sed -i 's|/var/www/html|/var/www/html/public_html|g' /etc/apache2/sites-available/000-default.conf
 
-# Copy application files
-COPY public_html/ /var/www/html/public_html/
+# Copy WordPress files from Emailworkz/public_html to container
+COPY Emailworkz/public_html/ /var/www/html/public_html/
 
 # Set proper permissions
-RUN chown -R www-data:www-data /var/www/html/public_html
+RUN chown -R www-data:www-data /var/www/html && \
+    chmod -R 755 /var/www/html
 
-# Configure PHP settings
-RUN echo "upload_max_filesize = 64M" >> /usr/local/etc/php/conf.d/wordpress.ini \
-    && echo "post_max_size = 64M" >> /usr/local/etc/php/conf.d/wordpress.ini \
-    && echo "memory_limit = 256M" >> /usr/local/etc/php/conf.d/wordpress.ini
+# Configure PHP for WordPress
+RUN echo "upload_max_filesize = 256M" >> /usr/local/etc/php/conf.d/wordpress.ini && \
+    echo "post_max_size = 256M" >> /usr/local/etc/php/conf.d/wordpress.ini && \
+    echo "memory_limit = 512M" >> /usr/local/etc/php/conf.d/wordpress.ini && \
+    echo "max_execution_time = 300" >> /usr/local/etc/php/conf.d/wordpress.ini && \
+    echo "default_socket_timeout = 60" >> /usr/local/etc/php/conf.d/wordpress.ini
 
 EXPOSE 80
 
