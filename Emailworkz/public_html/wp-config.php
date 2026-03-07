@@ -21,16 +21,16 @@ define('WP_AUTO_UPDATE_CORE', 'minor');// This setting is required to make sure 
 
 // ** MySQL settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
-define( 'DB_NAME', 'emailwor_emailworkznew' );
+define( 'DB_NAME', getenv('DB_NAME') ?: 'emailwor_emailworkznew' );
 
 /** MySQL database username */
-define( 'DB_USER', 'emailwor_emusern' );
+define( 'DB_USER', getenv('DB_USER') ?: 'emailwor_emusern' );
 
 /** MySQL database password */
-define( 'DB_PASSWORD', 'OgSG[)Za9J1~' );
+define( 'DB_PASSWORD', getenv('DB_PASSWORD') ?: 'OgSG[)Za9J1~' );
 
 /** MySQL hostname */
-define( 'DB_HOST', 'mysql' );
+define( 'DB_HOST', getenv('DB_HOST') ?: 'mysql' );
 
 /** Database Charset to use in creating database tables. */
 define( 'DB_CHARSET', 'utf8' );
@@ -93,10 +93,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 // Dynamically set WP_HOME and WP_SITEURL
 if ( ! defined( 'WP_HOME' ) ) {
-    define( 'WP_HOME', 'http://' . $_SERVER['HTTP_HOST'] );
+    $protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https://' : 'http://';
+    define( 'WP_HOME', $protocol . $_SERVER['HTTP_HOST'] );
 }
 if ( ! defined( 'WP_SITEURL' ) ) {
-    define( 'WP_SITEURL', 'http://' . $_SERVER['HTTP_HOST'] );
+    $protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https://' : 'http://';
+    define( 'WP_SITEURL', $protocol . $_SERVER['HTTP_HOST'] );
 }
 
 /** Sets up WordPress vars and included files. */
